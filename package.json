@@ -3,6 +3,6 @@
 "version": "1.0.0",
 "appname": "Amazon Luna",
 "packageType": "mods",
-"websiteURL": "https://amazon.com",
+"websiteURL": "https://luna.amazon.com/",
 "main": "index.js"
 }
